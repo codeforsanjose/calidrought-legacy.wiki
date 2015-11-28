@@ -68,4 +68,4 @@ Yes, the key presented in this image has been recycled.
 
 ### To-do:
 
-As of right now, I offer no easy way to create or delete new API keys. A user can be registered but an API key isn't created by default and has to be done manually by an admin of Calidrought's Stormpath account. I plan on implementing key management in the future.
+As of right now, I offer no easy way to create or delete *new* API keys. I plan on implementing simple key management in the future.
