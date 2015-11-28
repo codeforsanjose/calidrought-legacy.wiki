@@ -17,7 +17,7 @@ An overview of the continuous integration flow used for calidrought development.
 
 ### Hound CI
 
-Another service takes over on each pull request. Hound CI will automatically lint a pull request and mark it as failed if it does not pass if code quality is not up to 'snuff. Hound will also automatically comment on the pull requests code to indicate to the author which violations had occurred.
+Hound CI will automatically lint a pull request and mark it as failed if code quality is not up to 'snuff. Hound will also automatically comment on the pull requests' code to indicate to the author which violations had occurred.
 
 ### Code Climate
 
