@@ -34,7 +34,7 @@ X-Powered-By: Express
 }
 ```
 
-The access token is actually a JWT token with its own metadata and can be passed along in an authentication header to authenticate against Calidrought's protected API routes.
+The access token is actually a JWT and can be passed along in an authentication header to Calidrought's protected API routes.
 
 ```bash
 ⋊> ~ http GET http://ec2-54-167-131-100.compute-1.amazonaws.com/api/stations 'Authorization:Bearer eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiIyWkMzMDU4OUxDODdDTlM0NUVKUUlaR05PIiwiaXNzIjoiaHR0cHM6Ly9hcGkuc3Rvcm1wYXRoLmNvbS92MS9hcHBsaWNhdGlvbnMvWXNyQUhXdnd4NmhlVXp0eWxlUjJUIiwiaWF0IjoxNDQ4NjcxMjk2LCJleHAiOjE
@@ -63,9 +63,9 @@ To get an oauth bearer token, a developer can go to his Dashboard and view his A
 
 ![](http://i.imgur.com/zxNql5s.png)
 
-Yes, permanently presenting the secret key is pretty insecure. I plan on changing that.
+Yes, permanently presenting the secret key is pretty insecure - I plan on changing that.
 Yes, the key presented in this image has been recycled.
 
 ### To-do:
 
-As of right now, I offer no easy way to create or delete new API keys. A user can be registered but an API key isn't created by default an has to be done manually by an admin of Calidrought's Stormpath account. I plan on implementing key management in the future but as of right now.
+As of right now, I offer no easy way to create or delete new API keys. A user can be registered but an API key isn't created by default and has to be done manually by an admin of Calidrought's Stormpath account. I plan on implementing key management in the future.
