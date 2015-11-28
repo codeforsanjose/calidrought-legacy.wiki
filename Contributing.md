@@ -2,23 +2,22 @@
 
 ## Application requirements:
 
-* nodejs ~> 0.12.0
+* nodejs ~> 4.0.0
 * RethinkDB ~> 3.0
-* Redis ~> 2.0
+* Redis ~> 2.8
 
 ## Personal recommendations
 
 *I DO NOT RECOMMEND WINDOWS. SEE CLOUD 9 ENTRY*
 
-While you are free to install these pieces of software in any way you so choose, I can detail the way I'm handling these dependencies. I use ```nodenv``` to manage different versions of nodejs. It sits [here](https://github.com/ekalinin/nodeenv) and is installable via Homebrew (for OS X) and is available via some package managers. There is also the ```nvm``` application which is its equivalent.
+While you are free to install these pieces of software in any way you so choose, I can detail the way I'm handling these dependencies. I use ```nodenv``` to manage different versions of nodejs. It sits [here](https://github.com/ekalinin/nodeenv) and is installable via Homebrew (for OS X)]. There is also the ```nvm``` application which is its equivalent.
 
 
-```brew install rethinkdb && brew install redis``` will install the database dependencies on OS X. The databases should be in various Linux package managers as well. As far as Windows? There is a Redis 2.8 [port](https://github.com/MSOpenTech/redis/releases) done by an Open Tech group. RethinkDB straight up doesn't support Windows and their plans to are pretty far off. However, you can use something like Vagrant or Docker to have it run in an isolated environment and just expose and endpoint. See here: https://github.com/rethinkdb/rethinkdb/issues/1100
+```brew install rethinkdb && brew install redis``` will install the database dependencies on OS X. The databases should be in various Linux package managers as well. As far as Windows? There is a Redis 2.8 [port](https://github.com/MSOpenTech/redis/releases) done by an Open Tech group. RethinkDB straight up doesn't support Windows and their plans to do so are pretty far off. However, you can use something like Vagrant or Docker to have it run in an isolated environment and just expose and endpoint. See here: https://github.com/rethinkdb/rethinkdb/issues/1100
 
 Follow this to setup Redis to run as a daemon: https://gist.github.com/kenzie/2881769
 
 ## Alternatives to Windows
-
 
 ### Virtualization
 
