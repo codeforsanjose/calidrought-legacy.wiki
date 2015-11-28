@@ -17,7 +17,7 @@ sudo apt-get install libcap2-bin
 sudo setcap cap_net_bind_service=+ep (readlink -f `which node`)
 ```
 
-Then pull the repository from github and set the branch to production and then installed the dependencies.
+Then I pulled the repository from github and set the branch to production and then installed the dependencies.
 
 Wah-lah! I now have a fully functional calidrought server ready to be started up.
 
