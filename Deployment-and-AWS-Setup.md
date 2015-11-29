@@ -29,3 +29,11 @@ I installed [pm2](https://github.com/Unitech/pm2) - a process manager and load b
 And when I need to update the code:
 
 `git pull && pm2 restart 0`
+
+### Future Improvements
+There are so many things wrong with this setup I can't even. However, this was the quickest path to a prototype. Here are some future improvements that may come:
+
+* Multiple servers - 1 RethinkDB instance and 1 Redis instance
+* Remote deployment using pm2 or capistrano
+* Proper release cycle
+* Automatic deployment based on continuous integration process
